@@ -27,4 +27,4 @@ og svo til að skifta yfir i end scenið eg notaði þessa if block:
             SceneManager.LoadScene("End"); 
         }`
 i rubycontroller
-## Leikin er í build og öll skriftur og assets eru í:  
+## Leikin er í build og öll skriftur eru í: [game](game/scripts)
