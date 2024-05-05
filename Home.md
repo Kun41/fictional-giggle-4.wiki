@@ -27,4 +27,4 @@ og svo til að skifta yfir i end scenið eg notaði þessa if block:
             SceneManager.LoadScene("End"); 
         }`
 i rubycontroller
-## Leikin er í build og öll skriftur eru í: [game](game/scripts)
+## Leikin er í build og öll skriftur eru í: [game](https://github.com/Kun41/fictional-giggle-4/tree/main/game/scripts)
